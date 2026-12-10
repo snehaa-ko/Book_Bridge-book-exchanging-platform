@@ -10,7 +10,7 @@ The project focuses on implementing real-world full-stack development concepts i
 https://book-bridge-book-exchanging-platfor-bay.vercel.app
 
 💻 GitHub Repository:
-https://github.com/snehaa-ko/BookBridge
+[https://github.com/snehaa-ko/BookBridge](https://github.com/snehaa-ko/Book_Bridge-book-exchanging-platform)
 
 ---
 
